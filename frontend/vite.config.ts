@@ -7,6 +7,9 @@ export default defineConfig({
     port: 3000,
     strictPort: true,
   },
+  preview: {
+    allowedHosts: true,
+  },
   test: {
     environment: "jsdom",
     globals: true,
