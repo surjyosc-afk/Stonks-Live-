@@ -1,0 +1,9 @@
+{
+  "name": "STONKS™ — NSE Equity Intelligence",
+  "short_name": "STONKS™",
+  "description": "Explainable NSE equity research prototype developed by Ojyrus & HASHR.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050508",
+  "theme_color": "#7c5cff"
+}

@@ -1,0 +1,13 @@
+.git/
+.venv/
+.env
+*.env
+.vscode/
+.devin/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+frontend/
+notebooks/
+tests/
+*.md

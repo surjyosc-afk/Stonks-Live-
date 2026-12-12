@@ -1,0 +1,19 @@
+# Python / virtualenvs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets & local tooling
+.env
+*.env
+!.env.example
+.devin/
+.vscode/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
