@@ -17,3 +17,8 @@ __pycache__/
 # Frontend
 frontend/node_modules/
 frontend/dist/
+
+# Internal docs (not for repo)
+AUDIT.md
+AGENTS.md
+WHAT_TO_DO_BEFORE_LIVE.md
